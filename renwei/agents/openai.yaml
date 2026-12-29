@@ -1,0 +1,4 @@
+interface:
+  display_name: "人味儿 · 中文口语与改稿"
+  short_description: "整理口述、微信和老师口播，保留原意和本人语气，减少套话和刻意互动"
+  default_prompt: "用 $renwei 帮我把这段话说顺，意思别改，原来就自然的地方保留。"
