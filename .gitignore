@@ -1,0 +1,10 @@
+.codex/
+.env*
+*.jsonl
+*.sqlite*
+*.before-media-*
+verified.json
+*.mp3
+*.wav
+*.log
+node_modules/
